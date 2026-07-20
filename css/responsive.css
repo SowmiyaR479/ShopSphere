@@ -1,0 +1,15 @@
+@media (max-width: 768px) {
+  .hero-slider {
+    height: 70vh !important;
+  }
+  
+  .product-card {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .display-3 {
+    font-size: 2.5rem;
+  }
+}

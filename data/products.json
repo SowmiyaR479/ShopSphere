@@ -1,0 +1,94 @@
+
+[
+  {
+    "id": 1,
+    "name": "Sony WH-1000XM5 Wireless Headphones",
+    "category": "Electronics",
+    "price": 29999,
+    "discount": 22,
+    "rating": 4.8,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY4-msXVOb_Y1eiW4nPX7PyUqwXfdKEwhd78uH3ESQWg&s=10",
+    "brand": "Sony",
+    "description": "Industry-leading noise cancelling wireless headphones with exceptional sound quality.",
+    "stock": 45,
+    "specs": ["30hr Battery", "Active Noise Cancellation", "Bluetooth 5.2", "Touch Controls"]
+  },
+  {
+    "id": 2,
+    "name": "Premium Leather Jacket",
+    "category": "Fashion",
+    "price": 8999,
+    "discount": 15,
+    "rating": 4.6,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFfaZN56Dz0Qz6WNmd70acBDTgKUXHnx5qG7bN4cWHWQ&s=10",
+    "brand": "Urban Leather",
+    "description": "Genuine leather jacket with modern slim fit and premium stitching.",
+    "stock": 28,
+    "specs": ["Genuine Leather", "Warm Lining", "Multiple Pockets"]
+  },
+  {
+    "id": 3,
+    "name": "Apple Watch Ultra 2",
+    "category": "Electronics",
+    "price": 89999,
+    "discount": 10,
+    "rating": 4.9,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0fwO_odVxX-BE5ZkDATxW-gEoQpdTYDspdS-oZeA99Q&s=10",
+    "brand": "Apple",
+    "description": "Rugged and capable smartwatch with advanced health and fitness tracking.",
+    "stock": 15,
+    "specs": ["Titanium Case", "GPS + Cellular", "Up to 36hr Battery"]
+  },
+  {
+    "id": 4,
+    "name": "Stainless Steel Cookware Set",
+    "category": "Home & Kitchen",
+    "price": 6499,
+    "discount": 30,
+    "rating": 4.4,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbwfEngtDBvbzUGG-HuJgZ_e9H-4MntRS6k3kuqvqWzg&s=10",
+    "brand": "KitchenCraft",
+    "description": "10-Piece induction compatible premium stainless steel cookware set.",
+    "stock": 52,
+    "specs": ["Induction Base", "Dishwasher Safe", "Even Heat Distribution"]
+  },
+  {
+    "id": 5,
+    "name": "Glow Vitamin C Face Serum",
+    "category": "Beauty",
+    "price": 1299,
+    "discount": 25,
+    "rating": 4.7,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5bSHoaMxiuhtCnsBVPSvJ2Oojvj3QfGYi5Usq2KykNQ&s=10",
+    "brand": "The Ordinary",
+    "description": "20% Vitamin C + Hyaluronic Acid brightening serum for glowing skin.",
+    "stock": 120,
+    "specs": ["Brightens Skin", "Reduces Dark Spots", "Hydrating Formula"]
+  },
+  {
+    "id": 6,
+    "name": "Nike Air Max Running Shoes",
+    "category": "Sports",
+    "price": 8999,
+    "discount": 18,
+    "rating": 4.5,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn36q8m9qRjIXpZVC4hy5FhoWb5axkdKeps9lKiFY9rQ&s=10",
+    "brand": "Nike",
+    "description": "Comfortable and stylish running shoes with excellent cushioning.",
+    "stock": 67,
+    "specs": ["Air Cushioning", "Breathable Mesh", "Durable Sole"]
+  },
+  {
+    "id": 7,
+    "name": "Atomic Habits",
+    "category": "Books",
+    "price": 699,
+    "discount": 10,
+    "rating": 4.9,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS91nbp8LBnPNL-6byQhBH8GphxjoPGsgBpZC4TGSJ0w&s=10",
+    "brand": "James Clear",
+    "description": "International bestseller on building good habits and breaking bad ones.",
+    "stock": 200,
+    "specs": ["Paperback", "English", "320 Pages"]
+  }
+]
